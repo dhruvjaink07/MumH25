@@ -1,0 +1,297 @@
+# 🏥 Patient Surge Management System
+# Repository gitignore for Python backend + React frontend
+
+# ===================
+# PYTHON BACKEND FILES
+# ===================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+.ENV/
+.env/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ===================
+# REACT FRONTEND FILES
+# ===================
+
+# Dependencies
+frontend/node_modules/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Production build
+frontend/build/
+frontend/dist/
+
+# Runtime data
+frontend/pids
+frontend/*.pid
+frontend/*.seed
+frontend/*.pid.lock
+
+# Coverage directory used by tools like istanbul
+frontend/coverage/
+frontend/.nyc_output
+
+# Environment variables
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Editor directories and files
+frontend/.vscode/
+frontend/.idea/
+frontend/*.suo
+frontend/*.ntvs*
+frontend/*.njsproj
+frontend/*.sln
+frontend/*.sw?
+
+# MacOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ===================
+# DATA & SENSITIVE FILES
+# ===================
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Log files
+*.log
+logs/
+*.out
+
+# Configuration files with secrets
+config.ini
+secrets.json
+.secrets
+credentials.json
+
+# API keys and tokens
+.env
+.env.*
+!.env.example
+
+# ===================
+# HEALTHCARE SPECIFIC
+# ===================
+
+# Patient data (HIPAA compliance)
+patient_data/
+medical_records/
+phi_data/
+*.csv
+*.xlsx
+*.xls
+*patient*.json
+*medical*.json
+
+# ML model files (large files)
+*.pkl
+*.joblib
+*.h5
+*.pb
+*.onnx
+models/trained/
+checkpoints/
+
+# ===================
+# SYSTEM & TEMP FILES
+# ===================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# ===================
+# DEVELOPMENT TOOLS
+# ===================
+
+# Testing
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Documentation
+docs/_build/
+
+# Profiling
+.prof
+
+# ===================
+# DEPLOYMENT & INFRA
+# ===================
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Kubernetes
+*.kubeconfig
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Cloud provider configs
+.aws/
+.gcp/
+.azure/
+
+# ===================
+# PROJECT SPECIFIC
+# ===================
+
+# Generated reports
+reports/
+analytics/
+exports/
+
+# Cache directories
+.cache/
+cache/
+
+# Local configuration
+local_config.py
+local_settings.py
+
+# Development databases
+dev.db
+test.db
+
+# Synthetic data generated for testing
+synthetic_data/
+mock_data/
+test_data/
+
+# Performance profiling
+profile_output/
+.prof
